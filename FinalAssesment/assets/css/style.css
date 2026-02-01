@@ -1,0 +1,289 @@
+/* =========================
+   GLOBAL STYLING
+   ========================= */
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 30px;
+    background: #f8f8f8;
+    color: #222;
+}
+
+h2, h3 {
+    color: #333;
+    margin-bottom: 15px;
+}
+
+hr {
+    border: 0;
+    border-top: 1px solid #ccc;
+    margin: 20px 0;
+}
+
+/* =========================
+   NAVIGATION
+   ========================= */
+
+nav {
+    margin-bottom: 20px;
+}
+
+nav a {
+    margin-right: 12px;
+    text-decoration: none;
+    color: #004999;
+    font-weight: bold;
+}
+
+nav a:hover,
+nav a:focus {
+    text-decoration: underline;
+    outline: none;
+}
+
+/* =========================
+   SEARCH BOX
+   ========================= */
+
+.search-box {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 15px;
+    padding: 10px;
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+}
+
+.search-box label {
+    font-weight: bold;
+}
+
+.search-box input,
+.search-box select {
+    padding: 6px;
+    width: 140px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+/* =========================
+   TABLE STYLING
+   ========================= */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    background: #fff;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+table th {
+    background: #eaeaea;
+    font-weight: bold;
+}
+
+table th,
+table td {
+    padding: 10px;
+    border: 1px solid #ccc;
+    text-align: left;
+}
+
+table img {
+    max-width: 100px;
+    border-radius: 4px;
+}
+
+/* =========================
+   DEFAULT FORMS & BUTTONS
+   (Used by other pages)
+   ========================= */
+
+form input,
+form select,
+form textarea {
+    padding: 6px 8px;
+    margin: 6px 0;
+    font-size: 14px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    width: 320px;   /* 👈 fixed width instead of 100% */
+    box-sizing: border-box;
+}
+
+form textarea {
+    width: 420px;   /* textarea looks better a bit wider */
+}
+
+form button {
+    background: #004999;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    padding: 8px 18px;
+    border-radius: 4px;
+    transition: 0.3s;
+    width: auto;    /* 👈 button no longer full width */
+}
+
+form button:hover,
+form button:focus {
+    background: #003366;
+    outline: none;
+}
+
+
+/* =========================
+   SUCCESS / ERROR MESSAGES
+   ========================= */
+
+form p {
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+form p.success {
+    color: green;
+}
+
+form p.error {
+    color: red;
+}
+
+/* =========================
+   AJAX SEARCH RESULTS
+   ========================= */
+
+#results {
+    margin-top: 10px;
+}
+
+#results p {
+    background: #fff;
+    padding: 8px;
+    border: 1px solid #ddd;
+    margin: 4px 0;
+    border-radius: 4px;
+}
+
+#results a {
+    color: #004999;
+    text-decoration: none;
+}
+
+#results a:hover,
+#results a:focus {
+    text-decoration: underline;
+    outline: none;
+}
+
+/* =========================
+   LOGIN FORM (CLEAN & SMALL)
+   ========================= */
+
+/* =========================
+   SIMPLE LEFT LOGIN FORM
+   ========================= */
+
+.login-simple {
+    max-width: 320px;
+    margin: 40px 0;
+}
+
+.login-simple h3 {
+    margin-bottom: 12px;
+    font-size: 18px;
+}
+
+.login-form label {
+    display: block;
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+.login-form input {
+    width: 100%;
+    padding: 6px 8px;
+    font-size: 14px;
+    border: 1px solid #bbb;
+    border-radius: 3px;
+}
+
+.login-form input:focus {
+    border-color: #004999;
+    outline: none;
+}
+
+.login-form button {
+    margin-top: 14px;
+    padding: 7px 16px;
+    font-size: 14px;
+    background: #004999;
+    color: #fff;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+}
+
+.login-form button:hover {
+    background: #003366;
+}
+
+.login-simple .error {
+    margin-top: 8px;
+    font-size: 13px;
+    color: red;
+}
+
+}
+/* =========================
+   CONTACT INFO BOX
+   ========================= */
+
+.contact-info {
+    background: #fff;
+    border: 1px solid #ddd;
+    padding: 12px 15px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+}
+
+.contact-info p {
+    margin: 5px 0;
+    font-size: 14px;
+}
+
+.contact-info strong {
+    color: #004999;
+}
+
+
+/* =========================
+   RESPONSIVE STYLING
+   ========================= */
+
+@media (max-width: 768px) {
+
+    .search-box {
+        flex-direction: column;
+    }
+
+    .search-box input,
+    .search-box select {
+        width: 100%;
+    }
+
+    table th,
+    table td {
+        font-size: 14px;
+        padding: 8px;
+    }
+
+    .login-container {
+        margin: 30px 15px;
+    }
+}
